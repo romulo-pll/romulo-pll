@@ -1,9 +1,44 @@
-Sou um desenvolvedor web apaixonado por criar soluções digitais inovadoras e envolventes. Com uma sólida formação e experiência no desenvolvimento de aplicações web, estou sempre em busca de novos desafios para aprimorar minhas habilidades e agregar valor aos projetos em que trabalho.
+# 👋 Olá, eu sou Rômulo!
 
-Minha jornada profissional me proporcionou a oportunidade de trabalhar em diversas tecnologias, incluindo HTML5, CSS3, JavaScript, jQuery e Bootstrap, permitindo-me criar interfaces responsivas e intuitivas. Além disso, tenho expertise em desenvolvimento backend utilizando PHP e bancos de dados MySQL.
+Sou **desenvolvedor de software** apaixonado por tecnologia e por transformar problemas em soluções digitais eficientes, escaláveis e intuitivas.
 
-Sou altamente comprometido com a qualidade do código e busco constantemente as melhores práticas de desenvolvimento para garantir a eficiência, segurança e escalabilidade das aplicações que desenvolvo. Além disso, estou sempre aberto a aprender novas tecnologias e acompanhar as tendências do mercado, a fim de me manter atualizado e entregar soluções de ponta aos meus clientes e usuários.
+Tenho experiência no desenvolvimento de aplicações web e, ao longo da minha trajetória, trabalhei com diferentes tecnologias e participei de diversas etapas do ciclo de desenvolvimento — da concepção e arquitetura até a implementação, integração e entrega.
 
-Minha abordagem colaborativa e habilidades de comunicação me permitem trabalhar efetivamente em equipes multidisciplinares, compartilhando conhecimento e impulsionando a inovação. Tenho experiência em participar de todo o ciclo de desenvolvimento de projetos, desde a concepção até a implementação e a entrega, mantendo o foco no cumprimento de prazos e na satisfação dos stakeholders.
+## 💻 Sobre mim
 
-Sou movido por desafios e motivado a encontrar soluções elegantes para os problemas complexos que surgem no desenvolvimento web. Meu objetivo é sempre exceder as expectativas e alcançar resultados excepcionais em cada projeto que me envolvo.
+Minha experiência começou com tecnologias como **HTML5, CSS3, JavaScript, jQuery, Bootstrap, PHP e MySQL**, evoluindo ao longo dos anos para um ecossistema mais moderno de desenvolvimento web.
+
+Atualmente, tenho foco principalmente em:
+
+* ⚛️ React
+* 🔷 TypeScript
+* 🟨 JavaScript
+* 🎨 Tailwind CSS
+* 🐘 PHP
+* 🗄️ MySQL
+* 🔗 Desenvolvimento e integração de APIs
+* ⚙️ Git & GitHub
+* 🚀 CI/CD e automação
+
+Tenho grande preocupação com **qualidade de código, arquitetura, segurança, performance e escalabilidade**, buscando sempre aplicar boas práticas e soluções que sejam sustentáveis a longo prazo.
+
+## 🚀 Como trabalho
+
+Acredito que bons projetos vão além de simplesmente fazer o código funcionar.
+
+Busco entender o problema, avaliar diferentes abordagens e construir soluções que sejam:
+
+* **Escaláveis**
+* **Manuteníveis**
+* **Seguras**
+* **Performáticas**
+* **Fáceis de evoluir**
+
+## 🧠 Sempre aprendendo
+
+Tecnologia está em constante evolução, e gosto de acompanhar esse processo.
+
+Estou sempre explorando novas ferramentas, conceitos e arquiteturas que possam melhorar minha forma de desenvolver software e solucionar problemas.
+
+> "Código é apenas uma parte da solução. Entender o problema é o que permite construir a solução certa."
+
